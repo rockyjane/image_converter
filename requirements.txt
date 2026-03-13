@@ -2,3 +2,5 @@ customtkinter
 pillow
 pillow-heif
 tkinterdnd2
+opencv-python
+requests
