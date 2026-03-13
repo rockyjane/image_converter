@@ -68,7 +68,28 @@ python cli.py images/ --to jpg --quality 90
 * pillow
 * pillow-heif
 * tkinterdnd2
+* opencv-python
+* requests
 * concurrent.futures
+
+---
+
+# image-converter/
+├─ main.py                  # GUI 主程式
+├─ cli.py                   # CLI 工具
+├─ converter.py             # 核心轉檔邏輯
+├─ formats.py               # 支援格式
+├─ watermark.py             # 浮水印功能
+├─ gpu_accel.py             # GPU 轉檔
+├─ updater.py               # 自動更新
+├─ utils.py                 # 共用工具
+├─ requirements.txt
+├─ plugins/                 # 插件
+│   ├─ __init__.py
+│   └─ sample_plugin.py
+└─ ui/
+    ├─ thumbnail.py
+    └─ dragdrop.py
 
 ---
 
